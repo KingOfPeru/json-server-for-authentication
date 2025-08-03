@@ -1,0 +1,8 @@
+{
+  "/auth/login": "/auth/login",
+  "/auth/register": "/users",
+  "/auth/refresh": "/auth/login",
+  "/auth/user": "/profile",
+  "/api/users": "/users",
+  "/api/users/*": "/users/$1"
+} 
